@@ -1,0 +1,7 @@
+78098b89c88a74ebe8c20117b8754620
+::res://::1795778321
+images.jpg::CompressedTexture2D::6673215823562370856::1795778038::1795778058::1::::<><><>0<>0<>da47eb072edc1554210913d2b86d8a28<>res://.godot/imported/images.jpg-828aec76970545e387c8e5ec74aa0b53.ctex::
+jugador.gd::GDScript::5268491879264844116::1795777872::0::1::::<>CharacterBody2D<><>0<>0<><>::
+laboratorio.gd::GDScript::3654659325036003283::1795776685::0::1::::<>Node2D<><>0<>0<><>::
+laboratorio.tscn::PackedScene::2162856874245154041::1795778192::0::1::::<><><>0<>0<><>::uid://bsclx8ep36ohv::::res://laboratorio.gd<>uid://chcdj58yiq3e3::::res://jugador.gd<>uid://c2cs5iouxsowe::::res://images.jpg
+meta.png::CompressedTexture2D::703669208387589536::1795778311::1795778326::1::::<><><>0<>0<>42420532e22762f026e1a526e16c59e5<>res://.godot/imported/meta.png-b3e536bbd18143cb91e359efe1cafb60.ctex::
