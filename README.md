@@ -1,12 +1,6 @@
 # Cambios en el juego "Pasarela"
 
-## Descripción
-Actualizaciones recientes implementadas en el juego "Pasarela" para mejorar la experiencia de juego.
-
-## Cambios realizados
-
-### 1. Velocidad y frenado del jugador
-- Se ajustó la velocidad y el frenado del jugador para que tenga **inercia**, logrando un movimiento más fluido y realista.
-
-### 2. Detención al llegar a la meta
-- Al llegar a la meta, el jugador **frena de golpe** por haber completado el juego, permaneciendo detenido hasta que se reinicie la partida.
+| Qué hice y dónde | Parámetro inicial → Nuevo | Qué esperaba | Qué ocurrió en A y B | Qué dejaría y por qué |
+|---|---|---|---|---|
+| **Ajusté la velocidad y el frenado del jugador** (script de movimiento del jugador, `Jugador`) | `aceleracion` / `frenado`: sin inercia (movimiento instantáneo) → **con inercia** (aceleración y desaceleración progresivas) | Un movimiento más fluido y realista, donde el jugador gane y pierda velocidad de forma gradual | **A (antes):** el jugador se movía y lento e incomodo. **B (después):** el jugador acelera y frena progresivamente, sintiéndose más natural | **Dejaría la inercia**, porque mejora la sensación de control y hace el movimiento más orgánico sin afectar la jugabilidad |
+| **Frenado al llegar a la meta** (lógica de fin de nivel, `laboratorio` / `_on_meta_body_entered`) | Estado al llegar a meta: seguía con inercia → **freno de golpe** y bloqueo hasta reinicio | Que al completar el juego el jugador se detenga por completo y no pueda seguir moviéndose hasta reiniciar | **A (antes):** al llegar a la meta el jugador seguía deslizándose por la inercia. **B (después):** al llegar a la meta frena de golpe y queda detenido hasta reiniciar | **Dejaría el frenado al llegar a la meta**, porque marca claramente el fin de la partida y evita que el jugador siga moviéndose fuera de contexto |
