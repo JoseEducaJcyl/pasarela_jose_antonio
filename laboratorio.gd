@@ -7,3 +7,5 @@ func _unhandled_input(event: InputEvent) -> void:
 func _on_meta_body_entered(body: Node2D) -> void:
 	if body == $Jugador:
 		$Estado.text = "Meta alcanzada. Pulsa R para repetir"
+		$Jugador.aceleracion = 0
+		$Jugador.frenado = 600.0

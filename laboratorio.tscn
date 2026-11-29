@@ -21,6 +21,7 @@ size = Vector2(24, 32)
 
 [node name="Laboratorio" type="Node2D" unique_id=1957935598]
 script = ExtResource("1")
+metadata/_edit_vertical_guides_ = [-338.0]
 
 [node name="Titulo" type="Label" parent="." unique_id=931801287]
 offset_left = 28.0
